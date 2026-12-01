@@ -1,86 +1,417 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>NagOff: Block Open in App — Safari Popup &amp; Login Blocker</title>
-  <meta name="description" content="Silence Open in App banners, login walls, Google One-Tap prompts, and newsletter modals in Safari on Mac, iPhone, and iPad. Unwrap bounce links, strip URL trackers, and zap overlays 100% locally.">
-  <link rel="stylesheet" href="style.css">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>NagOff — Block Open in App, Cookie Popups &amp; Login Walls in Safari</title>
+  <meta name="description" content="Silence Open in App banners, cookie consent popups, anti-adblock modals, login walls, and Google One-Tap prompts in Safari on Mac, iPhone, and iPad. Clean URLs and zap overlays 100% on-device." />
+  <link rel="canonical" href="https://geometry-dash-4all.github.io/nonag-blocker-site/" />
+  <meta property="og:title" content="NagOff — Safari Popup, Cookie &amp; Login Wall Blocker" />
+  <meta property="og:description" content="Block Open in App banners, cookie banners, anti-adblock nags, and login walls in Safari on Mac, iPhone, and iPad — 100% on-device." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://geometry-dash-4all.github.io/nonag-blocker-site/" />
+  <meta property="og:image" content="https://geometry-dash-4all.github.io/nonag-blocker-site/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="NagOff — Safari Popup, Cookie &amp; Login Wall Blocker" />
+  <meta name="twitter:image" content="https://geometry-dash-4all.github.io/nonag-blocker-site/og-image.png" />
+  <link rel="icon" type="image/png" href="icon.png" />
+  <link rel="stylesheet" href="style.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "NagOff: Block Open in App",
+    "operatingSystem": "macOS, iOS, iPadOS",
+    "applicationCategory": "UtilitiesApplication",
+    "offers": {
+      "@type": "Offer",
+      "price": "2.99",
+      "priceCurrency": "USD"
+    },
+    "url": "https://geometry-dash-4all.github.io/nonag-blocker-site/",
+    "image": "https://geometry-dash-4all.github.io/nonag-blocker-site/og-image.png",
+    "description": "100% on-device Safari Web Extension and Companion App that blocks Open in App banners, cookie consent popups, anti-adblock nags, login walls, and URL trackers."
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Does NagOff track my browsing history or send URLs to a server?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. NagOff operates 100% locally on your Mac, iPhone, or iPad. All CSS rules, multi-language heuristics, cookie auto-reject clicks, bounce-link unwrapping, and URL tracker stripping execute strictly on your device with zero servers and zero analytics."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What if a website needs a login modal so I can sign in?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Open the NagOff Safari popup, switch to the Privacy tab, and tap Pause on site (or toggle off Hide App-Prompt & Login Overlays) to sign in cleanly, then resume protection in one tap."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is there a monthly subscription?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Never. NagOff is a single one-time Universal Purchase ($2.99) covering macOS, iOS, and iPadOS — with both the Safari Extension and native Companion App included."
+        }
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
-  <header class="nav">
-    <div class="container nav-inner">
-      <a class="brand" href="index.html">
-        <img src="icon.png" alt="NagOff icon" class="brand-img">
+  <div class="wrap">
+    <header class="nav">
+      <a class="nav-brand" href="index.html">
+        <img src="icon.png" alt="NagOff icon" />
         <span>NagOff</span>
       </a>
       <nav class="nav-links">
-        <a href="index.html#features">Features</a>
-        <a href="index.html#privacy">Privacy</a>
+        <a href="index.html" class="active">Home</a>
+        <a href="#features">Features</a>
+        <a href="#cleaner-tool">URL Cleaner</a>
         <a href="support.html">Support</a>
-        <a href="privacy.html">Privacy Policy</a>
+        <a href="privacy.html">Privacy</a>
       </nav>
-    </div>
-  </header>
+    </header>
 
-  <main>
     <section class="hero">
-      <div class="container hero-inner">
-        <span class="badge">Universal for Mac, iPhone &amp; iPad Safari · One-Time Purchase</span>
-        <h1>Silence “Open in App” banners, cookie popups &amp; login walls in Safari.</h1>
-        <p class="lead"><strong>NagOff: Block Open in App</strong> automatically hides intrusive app-install banners, cookie consent overlays, anti-blocker nags, sign-in walls, Google One-Tap boxes, and newsletter modals across 85+ top websites—plus unwraps bounce links, strips URL trackers via right-click, and zaps any stubborn popup <strong>100% locally on your device</strong>.</p>
-        <div class="hero-cta">
-          <a class="btn btn-primary" href="support.html">Safari Setup Guide</a>
-          <a class="btn btn-secondary" href="privacy.html">Read Privacy Commitment</a>
+      <div class="pill">Safari Web Extension · Mac, iPhone &amp; iPad</div>
+      <h1>Silence “Open in App” Banners &amp; Login Walls in Safari</h1>
+      <p class="lead">
+        NagOff automatically hides intrusive app-install banners, cookie consent popups, anti-adblock nags, login gates, and Google One-Tap prompts across 95+ top websites — plus unwraps bounce redirects, strips URL trackers, and zaps stubborn overlays 100% on-device.
+      </p>
+      <div class="cta-row">
+        <a class="btn primary" href="support.html#install">Get NagOff for Safari</a>
+        <a class="btn secondary" href="#cleaner-tool">Try Live URL Cleaner</a>
+      </div>
+      <div class="trust-bar">
+        <span>✓ 100% On-Device Processing</span>
+        <span>✓ Data Not Collected</span>
+        <span>✓ One-Time Lifetime Purchase</span>
+        <span>✓ 8-Language Localized UI</span>
+      </div>
+    </section>
+
+    <!-- 3-Column App & Extension Screenshots Showcase -->
+    <section class="showcase-grid">
+      <figure class="card showcase-card">
+        <img src="assets/preview-1.jpg" alt="NagOff Safari Extension 3-tab popup hiding Open in App banners and restoring clean reading" loading="lazy" />
+        <figcaption>Safari Extension: 3-Tab Shield, Detox Metrics &amp; Instant Filter Toggles</figcaption>
+      </figure>
+      <figure class="card showcase-card">
+        <img src="assets/preview-2.jpg" alt="NagOff Cookie Consent, Anti-Adblock Dismisser and Clean URL Copier" loading="lazy" />
+        <figcaption>Cookie Consent Auto-Dismiss, Anti-Adblock Recovery &amp; Clean URL Copier</figcaption>
+      </figure>
+      <figure class="card showcase-card">
+        <img src="assets/preview-3.jpg" alt="NagOff Native Companion App on iPhone and iPad" loading="lazy" />
+        <figcaption>Native Companion App Included for Mac, iPhone &amp; iPad</figcaption>
+      </figure>
+    </section>
+
+    <div id="features" class="section-head">
+      <h2>Calm, Uninterrupted Safari Browsing</h2>
+      <p>Six focused protections built natively for Apple devices — running silently before banners ever flash on screen.</p>
+    </div>
+
+    <section class="grid-3">
+      <article class="card">
+        <div class="card-icon">🛡️</div>
+        <h3>95+ Site Rules + Heuristics</h3>
+        <p>Blocks “Open in App” drawers, login walls, Google One-Tap boxes, and newsletter modals across Reddit, Instagram, X, Threads, Bluesky, Quora, Medium, Substack, LinkedIn, Claude, ChatGPT, and more.</p>
+      </article>
+      <article class="card">
+        <div class="card-icon">🍪</div>
+        <h3>Cookie Consent Auto-Dismiss</h3>
+        <p>Automatically rejects and hides OneTrust, Cookiebot, Quantcast, Didomi, FundingChoices, and TrustArc cookie dialogs while keeping page scrolling smooth and unlocked.</p>
+      </article>
+      <article class="card">
+        <div class="card-icon">🚫</div>
+        <h3>Anti-Adblock Nag Dismisser</h3>
+        <p>Clears intrusive blocker-detected walls, removes blurred article curtains, resets <code>overflow: hidden</code> scroll locks, and preserves legitimate media lightboxes.</p>
+      </article>
+      <article class="card">
+        <div class="card-icon">🔗</div>
+        <h3>URL Tracker Cleaner &amp; Unwrapper</h3>
+        <p>Unwraps <code>l.facebook.com</code>, <code>l.instagram.com</code>, <code>out.reddit.com</code>, and <code>google.com/url</code> bounce links and strips 55+ tracking parameters (<code>utm_*</code>, <code>fbclid</code>, <code>gclid</code>, <code>si</code>) while keeping <code>?v=</code> and <code>?q=</code> intact.</p>
+      </article>
+      <article class="card">
+        <div class="card-icon">⚡</div>
+        <h3>1-Tap Element Zapper &amp; Menu</h3>
+        <p>Launch Element Zapper (or right-click any page in macOS Safari) to hide sticky overlays per domain with instant Undo — localized across 8 languages.</p>
+      </article>
+      <article class="card">
+        <div class="card-icon">🔒</div>
+        <h3>Native Companion App Included</h3>
+        <p>Test shields in the live <strong>Nag Lab</strong>, inspect stripped trackers in <strong>URL Cleaner</strong>, browse all 95+ rules, and export/import JSON backups — one-time purchase, zero subscriptions.</p>
+      </article>
+    </section>
+
+    <!-- Live Interactive URL UTM/Tracking Cleaner & Nag Classifier -->
+    <section id="cleaner-tool" class="tool-box">
+      <div class="tool-head">
+        <div>
+          <h2>Live URL UTM / Tracking Cleaner &amp; Bounce Unwrapper</h2>
+          <p style="margin:0;color:var(--muted);">Paste any messy link below to unwrap bounce redirects and strip 55+ tracking parameters 100% locally in your browser.</p>
+        </div>
+        <button type="button" class="btn primary sm" id="uCopyBtn">Copy Clean Link</button>
+      </div>
+
+      <div class="preset-row">
+        <button type="button" class="preset-btn" data-url-preset="https://l.facebook.com/l.php?u=https%3A%2F%2Fnews.sample.org%2Fstory%3Fid%3D42%26utm_source%3Dfacebook%26fbclid%3DIwAR3xyz&h=AT0abc">Social Bounce Redirect</button>
+        <button type="button" class="preset-btn" data-url-preset="https://www.youtube.com/watch?v=dQw4w9WgXcQ&t=42s&si=Xj92KpLm&utm_source=share&feature=shared">YouTube Share Link</button>
+        <button type="button" class="preset-btn" data-url-preset="https://shop.sample.org/search?q=espresso+grinder&page=2&gclid=Cj0KC123&mc_cid=84729&utm_campaign=spring&yclid=99812#reviews">Shopping Link</button>
+      </div>
+
+      <div class="tool-grid">
+        <div class="tool-field" style="grid-column: 1 / -1;">
+          <label for="uInput">Messy or Redirecting URL</label>
+          <input id="uInput" type="url" value="https://l.facebook.com/l.php?u=https%3A%2F%2Fnews.sample.org%2Fstory%3Fid%3D42%26utm_source%3Dfacebook%26fbclid%3DIwAR3xyz&h=AT0abc" placeholder="https://..." />
         </div>
       </div>
+
+      <div class="tool-out" id="uResult">Analyzing URL…</div>
     </section>
 
-    <section id="features" class="section">
-      <div class="container">
-        <h2>Reclaim calm, uninterrupted browsing in Safari</h2>
-        <div class="grid">
-          <article class="card">
-            <h3>85+ Curated Site Rules + Heuristics</h3>
-            <p>Instant rule coverage for Reddit, Instagram, Facebook, X, Threads, Bluesky, TikTok, Quora, Pinterest, Medium, Substack, LinkedIn, Notion, Figma, Spotify, Stack Overflow, Temu, Shopee, Lazada, Claude, ChatGPT, Gemini, and more—backed by multi-language heuristics.</p>
-          </article>
-          <article class="card">
-            <h3>Cookie Consent &amp; Anti-Adblock Shields</h3>
-            <p>Auto-rejects and hides OneTrust, Cookiebot, Quantcast, Didomi, FundingChoices, and TrustArc cookie overlays, dismisses anti-blocker nag walls, clears blurred paywall layers, and restores native Safari scrolling.</p>
-          </article>
-          <article class="card">
-            <h3>1-Tap Element Zapper &amp; Context Menu</h3>
-            <p>Spot a stubborn site-specific banner? Activate Zap Overlay or right-click any element to hide it permanently per domain with instant Undo—now localized across 8 languages.</p>
-          </article>
-          <article class="card">
-            <h3>Right-Click Clean Links &amp; URL Cleaner</h3>
-            <p>Right-click any link to <strong>Copy Clean Link (Strip Trackers)</strong>: unwraps <code>l.facebook.com</code>, <code>l.instagram.com</code>, <code>out.reddit.com</code>, and <code>google.com/url</code> redirects and strips 55+ tracking parameters (<code>utm_*</code>, <code>fbclid</code>, <code>gclid</code>, <code>mc_cid</code>, <code>igshid</code>, <code>si</code>) while keeping functional links intact.</p>
-          </article>
+    <section id="classifier-tool" class="tool-box">
+      <div class="tool-head">
+        <div>
+          <h2>Live Nag &amp; Overlay Heuristic Classifier</h2>
+          <p style="margin:0;color:var(--muted);">Test how NagOff’s on-device heuristic engine classifies popups while preserving normal article paragraphs.</p>
         </div>
       </div>
-    </section>
 
-    <section id="privacy" class="section alt">
-      <div class="container">
-        <h2>100% On-Device Privacy · Data Not Collected</h2>
-        <p class="sub">Zero cloud servers. Zero accounts. Zero analytics. Zero tracking.</p>
-        <ul class="checklist">
-          <li><strong>All filtering runs locally in Safari:</strong> Page rules, heuristic checks, bounce-link unwrapping, and URL cleaning execute exclusively on your Mac, iPhone, or iPad—never sent to any remote server.</li>
-          <li><strong>Full Native Companion App Included:</strong> Test filters in the live <em>Nag Lab</em>, hand off links directly from Safari into the <em>URL Tracker Cleaner</em>, browse all 85+ built-in site rules, and export/import custom rules privately via JSON.</li>
-          <li><strong>One-Time Universal Purchase ($2.99):</strong> Pay once for Mac, iPhone, and iPad with zero recurring fees or third-party SDKs.</li>
-        </ul>
+      <div class="preset-row">
+        <button type="button" class="preset-btn" data-nag-text="Reddit looks better in the app. Open in App or Continue in Safari" data-nag-pos="fixed">Open-in-App Banner</button>
+        <button type="button" class="preset-btn" data-nag-text="We use cookies to personalize content. Accept all cookies or manage cookie preferences." data-nag-pos="fixed">Cookie Consent Popup</button>
+        <button type="button" class="preset-btn" data-nag-text="Ad blocker detected! Please turn off your ad blocker to continue reading." data-nag-pos="dialog">Anti-Adblock Modal</button>
+        <button type="button" class="preset-btn" data-nag-text="Sign in with Google to continue on this site" data-nag-pos="fixed">Google One-Tap</button>
+        <button type="button" class="preset-btn" data-nag-text="Many readers dislike Open in App banners on mobile sites, yet this article paragraph stays visible." data-nag-pos="article">Safe Article Prose</button>
       </div>
-    </section>
-  </main>
 
-  <footer class="footer">
-    <div class="container footer-inner">
-      <span>© 2026 NagOff: Block Open in App for Safari</span>
-      <div class="footer-links">
+      <div class="tool-grid">
+        <div class="tool-field" style="grid-column: span 2;">
+          <label for="nText">Element Text Content</label>
+          <input id="nText" type="text" value="Reddit looks better in the app. Open in App or Continue in Safari" />
+        </div>
+        <div class="tool-field">
+          <label for="nPos">Element Container / Position</label>
+          <select id="nPos">
+            <option value="fixed">Fixed / Sticky Overlay</option>
+            <option value="dialog">Modal Dialog (role="dialog")</option>
+            <option value="article">Normal Article (&lt;article&gt; static)</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="tool-out" id="nResult">Classifying candidate…</div>
+    </section>
+
+    <div class="section-head">
+      <h2>Frequently Asked Questions</h2>
+    </div>
+    <section class="faq-grid">
+      <article class="card">
+        <h3>Does NagOff track my browsing history?</h3>
+        <p>No. NagOff runs 100% locally on your Mac, iPhone, or iPad. Filter preferences, allowlisted sites, and custom zapper rules stay inside your local browser and app container with zero remote servers.</p>
+      </article>
+      <article class="card">
+        <h3>What if I need to sign in on a website?</h3>
+        <p>Open the NagOff toolbar popup, switch to the <strong>Privacy</strong> tab, and tap <strong>Pause on site</strong> (or toggle off <em>Hide App-Prompt &amp; Login Overlays</em>) anytime.</p>
+      </article>
+      <article class="card">
+        <h3>Is there a monthly subscription?</h3>
+        <p>Never. NagOff is a single one-time Universal Purchase ($2.99) covering macOS, iOS, and iPadOS — with both the Safari Extension and native Companion App included.</p>
+      </article>
+    </section>
+
+    <footer class="site">
+      <div>
+        <a href="index.html">Home</a>
         <a href="support.html">Support</a>
         <a href="privacy.html">Privacy Policy</a>
       </div>
-    </div>
-  </footer>
+      <div>© 2026 NagOff: Block Open in App for Safari. All rights reserved.</div>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      const EXACT_TRACKING = new Set([
+        'utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content',
+        'utm_id', 'utm_cid', 'utm_reader', 'utm_name', 'utm_social',
+        'fbclid', 'fb_action_ids', 'fb_action_types', 'fb_source', 'fb_ref',
+        'gclid', 'gclsrc', 'gbraid', 'wbraid', 'dclid', 'msclkid',
+        'yclid', 'ttclid', 'twclid', 'li_fat_id', 'epik', 'sccid',
+        'igshid', 'igsh', 's_kwcid', 'irclickid', 'clickid', 'ad_id',
+        'mc_cid', 'mc_eid', 'mkt_tok', '_hsenc', '_hsmi', 'hsctatracking',
+        'oly_enc_id', 'oly_anon_id', 'vero_id', 'vero_conv', 'wickedid',
+        'si', 'pp', 'ref_src', 'ref_url', 'ref_campaign', 'share_id', 'share_app_id',
+        'spm', 'scm', 'algo_exp_id', 'psc', 'smid', '_ga', '_gl', '_ke',
+        'feature', 'app', 'rdt_cid', 'share_link_id', 'sharer_id',
+        's_cid', 'ncid', 'sr_share', 'cmpid', 'icid', 'ocid', 'cvid'
+      ]);
+      const PREFIXES = ['utm_', 'hsa_', 'pk_', 'mtm_', 'pf_rd_', 'pd_rd_', 'mc_', 'fb_', 'ga_', 'oly_', 'trk_'];
+      const SAFE = new Set(['v', 'q', 'query', 'search', 's', 'page', 'p', 'id', 't', 'time', 'list', 'index', 'sort', 'order', 'filter', 'lang', 'hl', 'tab']);
+
+      function isTracker(k) {
+        const l = k.toLowerCase();
+        if (SAFE.has(l)) return false;
+        if (EXACT_TRACKING.has(l)) return true;
+        return PREFIXES.some((p) => l.startsWith(p));
+      }
+
+      function unwrapBounce(raw) {
+        let u;
+        try { u = new URL(raw); } catch (_) { return { unwrapped: false, host: null, url: raw }; }
+        const h = u.hostname.toLowerCase();
+        const p = u.pathname || '/';
+        let candidates = [];
+        if ((h.endsWith('facebook.com') || h === 'l.messenger.com') && (p === '/l.php' || p === '/flx/warn/')) candidates = ['u'];
+        else if (h === 'l.instagram.com' || h === 'l.threads.net') candidates = ['u'];
+        else if (h === 'out.reddit.com') candidates = ['url'];
+        else if (/^(www\.|m\.)?google\./.test(h) && p === '/url') candidates = ['q', 'url'];
+        else if (h.endsWith('youtube.com') && p === '/redirect') candidates = ['q'];
+        for (const key of candidates) {
+          const v = u.searchParams.get(key);
+          if (v && /^https?:\/\//i.test(v.trim())) {
+            return { unwrapped: true, host: h, url: v.trim() };
+          }
+        }
+        return { unwrapped: false, host: null, url: raw };
+      }
+
+      function cleanUrlLocal(raw) {
+        const trimmed = String(raw || '').trim();
+        if (!/^https?:\/\//i.test(trimmed)) return null;
+        const b = unwrapBounce(trimmed);
+        let parsed;
+        try { parsed = new URL(b.url); } catch (_) { return null; }
+        const removed = [];
+        const kept = [];
+        for (const [k, v] of parsed.searchParams.entries()) {
+          if (isTracker(k)) removed.push(k);
+          else kept.push([k, v]);
+        }
+        const rebuilt = new URL(parsed.origin + parsed.pathname + parsed.hash);
+        for (const [k, v] of kept) rebuilt.searchParams.append(k, v);
+        const cleanUrl = rebuilt.toString();
+        return {
+          cleanUrl,
+          unwrappedFrom: b.unwrapped ? b.host : null,
+          removed,
+          savedChars: Math.max(0, trimmed.length - cleanUrl.length)
+        };
+      }
+
+      function escHtml(s) {
+        return String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+      }
+
+      const uInput = document.getElementById('uInput');
+      const uResult = document.getElementById('uResult');
+      const uCopyBtn = document.getElementById('uCopyBtn');
+      let latestCleanUrl = '';
+
+      function renderCleaner() {
+        const res = cleanUrlLocal(uInput.value);
+        if (!res) {
+          latestCleanUrl = '';
+          uResult.innerHTML = '<span class="tone-warn">Enter a valid http(s) URL to inspect and clean locally.</span>';
+          return;
+        }
+        latestCleanUrl = res.cleanUrl;
+        const bounceBadge = res.unwrappedFrom
+          ? `<span class="param-chip">Unwrapped ${escHtml(res.unwrappedFrom)}</span>`
+          : '';
+        const paramChips = res.removed.map((k) => `<span class="param-chip">✕ ${escHtml(k)}</span>`).join('');
+        const statusLine = (res.removed.length > 0 || res.unwrappedFrom)
+          ? `<span class="tone-good">✓ Stripped ${res.removed.length} tracker(s)${res.unwrappedFrom ? ' &amp; unwrapped redirect' : ''} (−${res.savedChars} chars)</span>`
+          : `<span class="tone-good">✓ Link is already tracker-free</span>`;
+        uResult.innerHTML = `
+          ${statusLine}
+          ${(bounceBadge || paramChips) ? `<div class="param-chips">${bounceBadge}${paramChips}</div>` : ''}
+          <code class="clean-url-box">${escHtml(res.cleanUrl)}</code>
+        `;
+      }
+
+      uInput.addEventListener('input', renderCleaner);
+      document.querySelectorAll('[data-url-preset]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          uInput.value = btn.getAttribute('data-url-preset') || '';
+          renderCleaner();
+        });
+      });
+      uCopyBtn.addEventListener('click', async () => {
+        if (!latestCleanUrl) return;
+        try {
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            await navigator.clipboard.writeText(latestCleanUrl);
+          }
+        } catch (_) {}
+        const orig = uCopyBtn.textContent;
+        uCopyBtn.textContent = 'Copied Clean Link ✓';
+        setTimeout(() => { uCopyBtn.textContent = orig; }, 1800);
+      });
+      renderCleaner();
+
+      const nText = document.getElementById('nText');
+      const nPos = document.getElementById('nPos');
+      const nResult = document.getElementById('nResult');
+
+      function classifyLocal(text, pos) {
+        if (pos === 'article') {
+          return { action: 'preserved', label: 'Normal Article Content Preserved', detail: 'NagOff protects <article>, <main>, and static prose tags so editorial text mentioning banners is never hidden.' };
+        }
+        const t = String(text || '').trim();
+        if (/\b(open in (the )?app|get the app|continue in app|app store|better in the app)\b/i.test(t)) {
+          return { action: 'blocked', category: 'Open-in-App Banner', detail: 'Matched Open-in-App heuristic inside fixed/dialog overlay — hidden at document start.' };
+        }
+        if (/\b(sign in with google|continue with google|one-tap)\b/i.test(t)) {
+          return { action: 'blocked', category: 'Google One-Tap Prompt', detail: 'Matched floating Google Identity prompt — hidden cleanly without affecting page navigation.' };
+        }
+        if (/\b(ad\s*block(er)?|turn off your ad|disable.*blocker)\b/i.test(t)) {
+          return { action: 'blocked', category: 'Anti-Adblock Nag Modal', detail: 'Matched anti-adblock modal — dismissed, article blur removed, and native scrolling restored.' };
+        }
+        if (/\b(cookie(s)?|cookie preferences|accept all cookies|manage consent|gdpr)\b/i.test(t)) {
+          return { action: 'blocked', category: 'Cookie Consent Banner', detail: 'Matched GDPR / CMP consent popup — auto-rejected/hidden and scroll-lock restored.' };
+        }
+        if (/\b(sign in to continue|create (a )?free account|log in to view)\b/i.test(t)) {
+          return { action: 'blocked', category: 'Login & Sign-In Wall', detail: 'Matched read-gate login modal — dismissed and article blur cleared.' };
+        }
+        if (/\b(subscribe to our newsletter|enter your email)\b/i.test(t)) {
+          return { action: 'blocked', category: 'Newsletter Overlay', detail: 'Matched promo subscribe modal — hidden cleanly.' };
+        }
+        return { action: 'preserved', label: 'No Nag Pattern Matched', detail: 'Element remains untouched. Use the 1-Tap Element Zapper in Safari if you want to hide a custom element per domain.' };
+      }
+
+      function renderClassifier() {
+        const res = classifyLocal(nText.value, nPos.value);
+        if (res.action === 'blocked') {
+          nResult.innerHTML = `<span class="tone-good">🛡️ Blocked: ${escHtml(res.category)}</span><br/><span>${escHtml(res.detail)}</span>`;
+        } else {
+          nResult.innerHTML = `<span class="tone-warn">✓ ${escHtml(res.label)}</span><br/><span>${escHtml(res.detail)}</span>`;
+        }
+      }
+
+      nText.addEventListener('input', renderClassifier);
+      nPos.addEventListener('change', renderClassifier);
+      document.querySelectorAll('[data-nag-text]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          nText.value = btn.getAttribute('data-nag-text') || '';
+          nPos.value = btn.getAttribute('data-nag-pos') || 'fixed';
+          renderClassifier();
+        });
+      });
+      renderClassifier();
+    })();
+  </script>
 </body>
 </html>

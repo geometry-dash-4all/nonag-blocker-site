@@ -1,74 +1,80 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Support — NagOff: Block Open in App for Safari</title>
-  <link rel="stylesheet" href="style.css">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Support &amp; Safari Setup — NagOff: Block Open in App</title>
+  <meta name="description" content="Setup guide and customer support for NagOff: Block Open in App for Safari on Mac, iPhone, and iPad." />
+  <link rel="canonical" href="https://geometry-dash-4all.github.io/nonag-blocker-site/support.html" />
+  <link rel="icon" type="image/png" href="icon.png" />
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <header class="nav">
-    <div class="container nav-inner">
-      <a class="brand" href="index.html">
-        <img src="icon.png" alt="NagOff icon" class="brand-img">
+  <div class="wrap">
+    <header class="nav">
+      <a class="nav-brand" href="index.html">
+        <img src="icon.png" alt="NagOff icon" />
         <span>NagOff</span>
       </a>
       <nav class="nav-links">
         <a href="index.html">Home</a>
-        <a href="support.html">Support</a>
-        <a href="privacy.html">Privacy Policy</a>
+        <a href="index.html#features">Features</a>
+        <a href="index.html#cleaner-tool">URL Cleaner</a>
+        <a href="support.html" class="active">Support</a>
+        <a href="privacy.html">Privacy</a>
       </nav>
-    </div>
-  </header>
+    </header>
+  </div>
 
-  <main class="section">
-    <div class="container prose">
-      <h1>NagOff Support &amp; Setup Guide</h1>
+  <main class="prose" id="install">
+    <div class="prose-card">
+      <h1>NagOff Support &amp; Quick Setup</h1>
       <p>Follow the quick setup steps below to activate <strong>NagOff: Block Open in App</strong> in Safari on macOS, iPhone, or iPad, or report a stubborn banner directly to our team.</p>
 
       <h2>Enable in Safari on Mac</h2>
       <ol>
         <li>Open the <strong>NagOff</strong> app from Applications and click <strong>Open Safari Extension Settings</strong> on the Safari Setup tab.</li>
         <li>Check the box next to <strong>NagOff: Block Open in App</strong>.</li>
-        <li>Choose <strong>Always Allow on Every Website</strong> so NagOff can hide “Open in App” banners, login walls, and Google One-Tap prompts before they flash on screen.</li>
+        <li>Choose <strong>Always Allow on Every Website</strong> so NagOff can hide “Open in App” banners, cookie dialogs, anti-adblock modals, and login walls before they flash on screen.</li>
       </ol>
 
       <h2>Enable in Safari on iPhone &amp; iPad</h2>
       <ol>
-        <li>Open <strong>Settings → Apps → Safari → Extensions</strong>.</li>
+        <li>Open Apple <strong>Settings → Apps → Safari → Extensions</strong>.</li>
         <li>Tap <strong>NagOff: Block Open in App</strong> and switch <strong>Allow Extension</strong> ON.</li>
         <li>Under Permissions, select <strong>Allow</strong> for All Websites.</li>
-        <li>While browsing in Safari, tap the Extensions icon in the address bar anytime to view blocked counts, pause a specific site, launch the <strong>Zap Overlay</strong> tool, <strong>Copy Clean URL</strong>, or <strong>Open URL Cleaner in App</strong>.</li>
+        <li>While browsing in Safari, tap the Extensions icon in the address bar anytime to open the 3-tab popup (<strong>Shield</strong>, <strong>Privacy</strong>, <strong>Tools</strong>), launch <strong>Element Zapper</strong>, tap <strong>Copy Clean Link</strong>, or open the native <strong>Companion App</strong>.</li>
       </ol>
 
       <h2>Frequently Asked Questions</h2>
       <h3>How do I hide a stubborn popup that isn’t covered yet?</h3>
-      <p>Click the NagOff icon in Safari’s toolbar and choose <strong>Zap Overlay</strong> (or press <code>Option + Shift + Z</code> on Mac). Click the unwanted popup to hide it and save a persistent per-domain rule. Tap <strong>Undo</strong> or <strong>Clear rules</strong> anytime to restore it.</p>
+      <p>Open the NagOff popup in Safari’s toolbar, switch to <strong>Tools</strong>, and tap <strong>Element Zapper</strong> (or press <code>Option + Shift + Z</code> on Mac). Click any unwanted sticky overlay to hide it and save a persistent per-domain rule. Tap <strong>Undo</strong> or <strong>Clear rules</strong> anytime to restore it.</p>
 
       <h3>What if a site needs a login modal to sign in?</h3>
-      <p>Open the NagOff toolbar popup and tap <strong>Pause on site</strong> (or toggle off <em>Login &amp; Sign-In Walls</em> temporarily) to sign in cleanly, then resume protection with one click.</p>
+      <p>Open the NagOff toolbar popup, switch to the <strong>Privacy</strong> tab, and tap <strong>Pause on site</strong> (or toggle off <em>Hide App-Prompt &amp; Login Overlays</em> on the Shield tab) to sign in cleanly, then resume protection in one tap.</p>
 
-      <h3>Does Copy Clean URL break video or search links?</h3>
-      <p>No. Whether you click <strong>Copy Clean URL</strong> in the toolbar popup or right-click any link in macOS Safari and choose <strong>Copy Clean Link (Strip Trackers)</strong>, NagOff automatically unwraps tracking redirectors (<code>l.facebook.com</code>, <code>l.instagram.com</code>, <code>out.reddit.com</code>, <code>google.com/url</code>), strips known tracking parameters (<code>utm_*</code>, <code>fbclid</code>, <code>gclid</code>, <code>mc_cid</code>, <code>igshid</code>, <code>si</code>, etc.), and preserves functional parameters like <code>?v=</code>, <code>?q=</code>, <code>?page=</code>, and <code>?t=</code>.</p>
+      <h3>Does Copy Clean Link break video or search links?</h3>
+      <p>No. Whether you tap <strong>Copy Clean Link</strong> on the Privacy tab or right-click any link in macOS Safari and choose <strong>Copy Clean Link (Strip Trackers)</strong>, NagOff automatically unwraps tracking redirectors (<code>l.facebook.com</code>, <code>l.instagram.com</code>, <code>out.reddit.com</code>, <code>google.com/url</code>), strips known tracking parameters (<code>utm_*</code>, <code>fbclid</code>, <code>gclid</code>, <code>mc_cid</code>, <code>igshid</code>, <code>si</code>), and preserves functional parameters like <code>?v=</code>, <code>?q=</code>, <code>?page=</code>, and <code>?t=</code>.</p>
 
       <h3>How do Cookie Consent &amp; Anti-Adblock Shields work?</h3>
-      <p>Both shields run locally in Safari and can be toggled anytime from the NagOff popup (localized in 8 languages). NagOff hides intrusive consent dialogs (OneTrust, Cookiebot, Quantcast, Didomi, FundingChoices, TrustArc), dismisses anti-blocker modals, and restores blurred article text and page scrolling.</p>
+      <p>Both shields run locally in Safari and can be toggled anytime from the NagOff Shield tab (localized in 8 languages). NagOff auto-rejects and hides intrusive consent dialogs (OneTrust, Cookiebot, Quantcast, Didomi, FundingChoices, TrustArc), dismisses anti-blocker modals, and restores blurred article text and page scrolling.</p>
 
       <h2>Contact &amp; Report a Banner</h2>
-      <p>Need assistance or want us to add a built-in rule for a nagging website? Open a ticket directly on our public support tracker:<br>
-      <a class="btn btn-primary" style="margin-top:12px;" href="https://github.com/geometry-dash-4all/nonag-blocker-site/issues/new">Open Support Issue on GitHub</a></p>
+      <p>Need assistance or want us to add a built-in rule for a nagging website? Open a ticket directly on our public support tracker:</p>
+      <p><a class="btn primary sm" href="https://github.com/geometry-dash-4all/nonag-blocker-site/issues/new">Open Support Issue on GitHub</a></p>
       <p>We review every support request and typically respond within 1–2 business days.</p>
     </div>
   </main>
 
-  <footer class="footer">
-    <div class="container footer-inner">
-      <span>© 2026 NagOff: Block Open in App for Safari</span>
-      <div class="footer-links">
+  <div class="wrap">
+    <footer class="site">
+      <div>
         <a href="index.html">Home</a>
+        <a href="support.html">Support</a>
         <a href="privacy.html">Privacy Policy</a>
       </div>
-    </div>
-  </footer>
+      <div>© 2026 NagOff: Block Open in App for Safari.</div>
+    </footer>
+  </div>
 </body>
 </html>
