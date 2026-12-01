@@ -1,42 +1,47 @@
+/* NagOff — US Dollar Seal & Crisp Treasury Broadsheet (Zero Gradients, 3-Layer Depth) */
 :root {
-  --bg: #f2f2f7;
-  --surface: #ffffff;
-  --surface-2: #e8ecf2;
-  --divider: rgba(15, 23, 42, 0.06);
-  --text: #0f172a;
-  --muted: #475569;
-  --accent: #0f766e;
-  --accent-strong: #0d9488;
-  --accent-soft: rgba(13, 148, 136, 0.12);
-  --good: #059669;
-  --good-bg: rgba(5, 150, 105, 0.12);
-  --warn: #d97706;
-  --warn-bg: rgba(217, 119, 6, 0.13);
-  --danger: #dc2626;
-  --danger-bg: rgba(220, 38, 38, 0.12);
-  --card-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.88), 0 1px 3px rgba(15, 23, 42, 0.05), 0 10px 24px rgba(15, 23, 42, 0.06);
-  --track-shadow: inset 0 1px 2px rgba(15, 23, 42, 0.07);
+  --bg: #f2efe5;
+  --surface: #faf8f3;
+  --surface-2: #e3dfce;
+  --divider: rgba(19, 78, 58, 0.14);
+  --text: #141d18;
+  --muted: #4e5d53;
+  --accent: #134e3a;
+  --accent-strong: #0e3b2c;
+  --accent-soft: rgba(19, 78, 58, 0.11);
+  --brass: #9a6b16;
+  --brass-soft: rgba(154, 107, 22, 0.14);
+  --good: #134e3a;
+  --good-bg: rgba(19, 78, 58, 0.12);
+  --warn: #9a6b16;
+  --warn-bg: rgba(154, 107, 22, 0.15);
+  --danger: #b91c1c;
+  --danger-bg: rgba(185, 28, 28, 0.12);
+  --card-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.92), 0 1px 3px rgba(20, 29, 24, 0.06), 0 12px 26px rgba(78, 93, 83, 0.09);
+  --track-shadow: inset 0 1px 2px rgba(20, 29, 24, 0.10);
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #0f1117;
-    --surface: #1b1f29;
-    --surface-2: #141720;
-    --divider: rgba(255, 255, 255, 0.07);
-    --text: #f1f5f9;
-    --muted: #94a3b8;
+    --bg: #101613;
+    --surface: #17201b;
+    --surface-2: #0b110e;
+    --divider: rgba(45, 212, 191, 0.16);
+    --text: #edf3ef;
+    --muted: #8fa398;
     --accent: #2dd4bf;
     --accent-strong: #14b8a6;
     --accent-soft: rgba(45, 212, 191, 0.14);
-    --good: #34d399;
-    --good-bg: rgba(52, 211, 153, 0.16);
-    --warn: #fbbf24;
-    --warn-bg: rgba(251, 191, 36, 0.16);
+    --brass: #d4a13e;
+    --brass-soft: rgba(212, 161, 62, 0.16);
+    --good: #2dd4bf;
+    --good-bg: rgba(45, 212, 191, 0.16);
+    --warn: #d4a13e;
+    --warn-bg: rgba(212, 161, 62, 0.18);
     --danger: #f87171;
     --danger-bg: rgba(248, 113, 113, 0.16);
-    --card-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08), 0 2px 6px rgba(0, 0, 0, 0.28), 0 14px 28px rgba(0, 0, 0, 0.36);
-    --track-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.42);
+    --card-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.07), 0 2px 6px rgba(0, 0, 0, 0.34), 0 16px 34px rgba(0, 0, 0, 0.44);
+    --track-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.50);
   }
 }
 
@@ -52,7 +57,7 @@ body {
   margin: 0;
   background: var(--bg);
   color: var(--text);
-  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Helvetica Neue", sans-serif;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Helvetica Neue", sans-serif;
   line-height: 1.58;
   -webkit-font-smoothing: antialiased;
 }
@@ -71,6 +76,7 @@ header.nav {
   padding: 18px 0;
   gap: 16px;
   flex-wrap: wrap;
+  border-bottom: 2px solid var(--accent);
 }
 
 .nav-brand {
@@ -79,16 +85,18 @@ header.nav {
   gap: 11px;
   text-decoration: none;
   color: var(--text);
+  font-family: "New York", Georgia, "Times New Roman", serif;
   font-weight: 800;
-  font-size: 17px;
-  letter-spacing: -0.025em;
+  font-size: 19px;
+  letter-spacing: -0.015em;
 }
 
 .nav-brand img {
   width: 38px;
   height: 38px;
-  border-radius: 10px;
-  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.15);
+  border-radius: 8px;
+  border: 1px solid var(--divider);
+  box-shadow: 0 4px 12px rgba(19, 78, 58, 0.18);
 }
 
 .nav-links {
@@ -102,7 +110,7 @@ header.nav {
   color: var(--muted);
   text-decoration: none;
   font-size: 14px;
-  font-weight: 600;
+  font-weight: 650;
   transition: color 0.15s ease;
 }
 
@@ -111,33 +119,43 @@ header.nav {
   color: var(--accent);
 }
 
-/* Centered Apple Hero */
+/* Broadsheet Clean Certificate Hero (Double-Rule Treasury Border inside Hero) */
 .hero {
-  padding: 52px 0 38px;
+  background: var(--surface);
+  border: 2px solid var(--accent);
+  outline: 1px solid var(--brass);
+  outline-offset: -7px;
+  border-radius: 10px;
+  padding: 46px 36px 38px;
+  margin: 26px 0 34px;
   text-align: center;
+  box-shadow: var(--card-shadow);
 }
 
 .pill {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  padding: 6px 15px;
-  border-radius: 999px;
-  background: var(--accent-soft);
-  color: var(--accent);
+  padding: 5px 15px;
+  border-radius: 4px;
+  border: 1px solid var(--brass);
+  background: var(--brass-soft);
+  color: var(--brass);
+  font-family: "New York", Georgia, serif;
   font-size: 12px;
-  font-weight: 750;
-  letter-spacing: 0.03em;
+  font-weight: 800;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
   margin-bottom: 18px;
 }
 
 h1 {
+  font-family: "New York", Georgia, "Times New Roman", serif;
   margin: 0 auto 18px;
   max-width: 860px;
   font-size: clamp(34px, 5vw, 54px);
   line-height: 1.07;
-  letter-spacing: -0.038em;
+  letter-spacing: -0.025em;
 }
 
 .lead {
@@ -160,11 +178,11 @@ h1 {
   justify-content: center;
   gap: 8px;
   padding: 13px 22px;
-  border-radius: 12px;
+  border-radius: 8px;
   font-weight: 700;
   font-size: 15px;
   text-decoration: none;
-  border: none;
+  border: 1px solid transparent;
   cursor: pointer;
   font-family: inherit;
   transition: transform 0.1s ease, background 0.15s ease;
@@ -175,31 +193,32 @@ h1 {
 }
 
 .btn.primary {
-  background: var(--accent-strong);
-  color: #ffffff;
-  box-shadow: 0 10px 24px rgba(13, 148, 136, 0.24);
+  background: var(--accent);
+  color: #faf8f3;
+  box-shadow: 0 10px 24px rgba(19, 78, 58, 0.24);
 }
 
 .btn.primary:hover {
-  background: var(--accent);
+  background: var(--accent-strong);
 }
 
 @media (prefers-color-scheme: dark) {
   .btn.primary {
-    color: #062825;
+    color: #071a14;
   }
 }
 
 .btn.secondary {
-  background: var(--surface);
+  background: var(--bg);
   color: var(--text);
+  border-color: var(--divider);
   box-shadow: var(--card-shadow);
 }
 
 .btn.sm {
   padding: 8px 14px;
   font-size: 13px;
-  border-radius: 9px;
+  border-radius: 7px;
 }
 
 .trust-bar {
@@ -208,8 +227,10 @@ h1 {
   gap: 24px;
   flex-wrap: wrap;
   margin-top: 26px;
+  padding-top: 18px;
+  border-top: 1px solid var(--divider);
   font-size: 13px;
-  font-weight: 600;
+  font-weight: 650;
   color: var(--muted);
 }
 
@@ -229,7 +250,7 @@ h1 {
 .showcase-card img {
   width: 100%;
   height: auto;
-  border-radius: 12px;
+  border-radius: 8px;
   display: block;
 }
 
@@ -248,9 +269,10 @@ h1 {
 }
 
 .section-head h2 {
+  font-family: "New York", Georgia, "Times New Roman", serif;
   margin: 0 0 10px;
   font-size: clamp(26px, 3.5vw, 36px);
-  letter-spacing: -0.03em;
+  letter-spacing: -0.02em;
 }
 
 .section-head p {
@@ -259,7 +281,7 @@ h1 {
   font-size: 16px;
 }
 
-/* 6-Card Grid (Elevated Surface, Zero Outer Border) */
+/* 6-Card Grid */
 .grid-3 {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
@@ -269,8 +291,8 @@ h1 {
 
 .card {
   background: var(--surface);
-  border: none;
-  border-radius: 18px;
+  border: 1px solid var(--divider);
+  border-radius: 10px;
   padding: 24px;
   box-shadow: var(--card-shadow);
 }
@@ -278,9 +300,10 @@ h1 {
 .card-icon {
   width: 40px;
   height: 40px;
-  border-radius: 11px;
-  background: var(--accent-soft);
-  color: var(--accent);
+  border-radius: 8px;
+  background: var(--brass-soft);
+  color: var(--brass);
+  border: 1px solid var(--divider);
   display: grid;
   place-items: center;
   font-size: 19px;
@@ -288,9 +311,10 @@ h1 {
 }
 
 .card h3 {
+  font-family: "New York", Georgia, serif;
   margin: 0 0 8px;
   font-size: 18px;
-  letter-spacing: -0.02em;
+  letter-spacing: -0.015em;
 }
 
 .card p {
@@ -299,11 +323,12 @@ h1 {
   font-size: 14.5px;
 }
 
-/* Interactive Tool Boxes (Elevated Card + Recessed Inputs & Output) */
+/* Interactive Tool Boxes */
 .tool-box {
   background: var(--surface);
-  border: none;
-  border-radius: 22px;
+  border: 1px solid var(--divider);
+  border-top: 3px solid var(--accent);
+  border-radius: 12px;
   padding: 28px;
   margin: 28px 0 42px;
   box-shadow: var(--card-shadow);
@@ -318,9 +343,10 @@ h1 {
 }
 
 .tool-box h2 {
+  font-family: "New York", Georgia, serif;
   margin: 0 0 6px;
   font-size: 24px;
-  letter-spacing: -0.025em;
+  letter-spacing: -0.02em;
 }
 
 .preset-row {
@@ -331,8 +357,8 @@ h1 {
 }
 
 .preset-btn {
-  border: none;
-  border-radius: 999px;
+  border: 1px solid var(--divider);
+  border-radius: 6px;
   padding: 6px 13px;
   font-family: inherit;
   font-size: 12.5px;
@@ -363,18 +389,18 @@ h1 {
 }
 
 .tool-field label {
-  font-size: 11.5px;
+  font-size: 11px;
   font-weight: 750;
-  color: var(--muted);
+  color: var(--brass);
   text-transform: uppercase;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.05em;
 }
 
 .tool-field input,
 .tool-field select {
   padding: 11px 13px;
-  border-radius: 10px;
-  border: none;
+  border-radius: 8px;
+  border: 1px solid var(--divider);
   background: var(--surface-2);
   box-shadow: var(--track-shadow);
   font-size: 15px;
@@ -384,15 +410,16 @@ h1 {
 
 .tool-field input:focus,
 .tool-field select:focus {
-  outline: 2px solid var(--accent-strong);
+  outline: 2px solid var(--accent);
   outline-offset: -2px;
 }
 
 .tool-out {
   margin-top: 18px;
   padding: 16px 18px;
-  border-radius: 14px;
+  border-radius: 8px;
   background: var(--surface-2);
+  border: 1px solid var(--divider);
   box-shadow: var(--track-shadow);
   font-size: 15px;
   line-height: 1.55;
@@ -408,9 +435,9 @@ h1 {
 .param-chip {
   display: inline-block;
   padding: 3px 9px;
-  border-radius: 999px;
-  background: var(--accent-soft);
-  color: var(--accent);
+  border-radius: 4px;
+  background: var(--brass-soft);
+  color: var(--brass);
   font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
   font-size: 12px;
   font-weight: 700;
@@ -420,12 +447,13 @@ h1 {
   display: block;
   margin-top: 8px;
   padding: 10px 12px;
-  border-radius: 10px;
+  border-radius: 8px;
   background: var(--surface);
+  border: 1px solid var(--divider);
   font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
   font-size: 13.5px;
   word-break: break-all;
-  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.06);
+  box-shadow: 0 1px 2px rgba(20, 29, 24, 0.06);
 }
 
 .tone-good { color: var(--good); font-weight: 750; }
@@ -448,7 +476,9 @@ h1 {
 
 .prose-card {
   background: var(--surface);
-  border-radius: 22px;
+  border: 1px solid var(--divider);
+  border-top: 3px solid var(--accent);
+  border-radius: 12px;
   padding: 32px;
   box-shadow: var(--card-shadow);
 }
@@ -460,9 +490,10 @@ h1 {
 }
 
 .prose h2 {
+  font-family: "New York", Georgia, serif;
   margin-top: 30px;
   font-size: 20px;
-  letter-spacing: -0.02em;
+  letter-spacing: -0.015em;
 }
 
 .prose h3 {
